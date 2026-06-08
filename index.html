@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Plumber On Demand | Emergency Plumbing 24/7 – 45-Min Response</title>
+  <meta name="description" content="Emergency plumber at your door in 45 minutes. Licensed & insured. Serving Toronto, GTA, and surrounding areas. Call 1-888-449-7444 now!">
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #fff; color: #1A2C3E; line-height: 1.5; scroll-behavior: smooth; }
+    :root {
+      --primary-dark: #0B2B40; --primary-deep: #1A4A6F; --primary-blue: #1E5A7D;
+      --accent: #E85D04; --accent-hover: #BF4703; --gray-light: #F8F9FC;
+      --gray-border: #E9EDF2; --text-muted: #4A5B6E;
+      --white: #fff; --shadow-sm: 0 8px 20px rgba(0,0,0,0.05); --shadow-md: 0 12px 28px rgba(0,0,0,0.08);
+    }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
+    /* Header */
+    .site-header { position: sticky; top: 0; z-index: 1000; background: var(--white); box-shadow: 0 4px 12px rgba(0,0,0,0.03); border-bottom: 1px solid var(--gray-border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 0.75rem 0; }
+    .logo-img { height: 50px; width: auto; display: block; }
+    .nav-menu { display: flex; gap: 2rem; align-items: center; }
+    .nav-links { display: flex; gap: 1.8rem; list-style: none; }
+    .nav-links a { text-decoration: none; font-weight: 500; color: #1A2C3E; transition: 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+    .header-phone { font-weight: 700; font-size: 1.2rem; color: var(--primary-deep); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; background: var(--gray-light); padding: 0.5rem 1rem; border-radius: 60px; }
+    .emergency-cta { background: var(--accent); color: white; padding: 0.6rem 1.4rem; border-radius: 40px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; margin-left: 1rem; transition: 0.2s; }
+    .emergency-cta:hover { background: var(--accent-hover); transform: scale(1.02); }
+    .hamburger { display: none; font-size: 1.8rem; cursor: pointer; background: none; border: none; color: var(--primary-deep); }
+    /* Hero */
+    .hero { background: linear-gradient(107deg, #F2F5FA 0%, #ffffff 100%); padding: 3rem 0 4rem; }
+    .hero-grid { display: flex; flex-wrap: wrap; align-items: center; gap: 2rem; }
+    .hero-content { flex: 1.2; }
+    .hero-badge { background: var(--primary-deep); color: white; display: inline-block; padding: 0.3rem 1rem; border-radius: 30px; font-size: 0.8rem; font-weight: 600; margin-bottom: 1.2rem; }
+    .hero h1 { font-size: 3rem; font-weight: 800; line-height: 1.2; color: var(--primary-dark); margin-bottom: 1rem; }
+    .hero-highlight { color: var(--accent); }
+    .hero p { font-size: 1.2rem; color: var(--text-muted); margin-bottom: 1.8rem; }
+    .cta-group { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+    .btn-primary { background: var(--accent); color: white; padding: 0.9rem 2rem; border-radius: 50px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: 0.2s; border: none; cursor: pointer; }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); }
+    .btn-secondary { background: transparent; border: 2px solid var(--primary-deep); color: var(--primary-deep); padding: 0.85rem 1.9rem; border-radius: 50px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+    .trust-row { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 1rem; align-items: center; }
+    .hero-image { flex: 1; border-radius: 2rem; overflow: hidden; box-shadow: var(--shadow-md); }
+    .hero-image img { width: 100%; height: auto; display: block; }
+    /* Sections */
+    section { padding: 5rem 0; }
+    .section-title { font-size: 2.3rem; font-weight: 700; text-align: center; margin-bottom: 0.8rem; }
+    .section-sub { text-align: center; color: var(--text-muted); max-width: 700px; margin: 0 auto 2.5rem; }
+    /* Services Grid */
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; margin-top: 1rem; }
+    .service-card { background: var(--white); border-radius: 1.25rem; padding: 1.8rem; text-align: center; box-shadow: var(--shadow-sm); border: 1px solid var(--gray-border); transition: 0.2s; }
+    .service-card i { font-size: 2.5rem; color: var(--primary-blue); margin-bottom: 1rem; }
+    .service-card h3 { font-size: 1.4rem; margin-bottom: 0.8rem; }
+    .service-card p { color: var(--text-muted); margin-bottom: 1rem; font-size: 0.95rem; }
+    /* Service Areas (long list) */
+    .areas-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.7rem; margin-top: 2rem; max-height: 400px; overflow-y: auto; padding: 0.5rem; border: 1px solid var(--gray-border); border-radius: 1rem; background: var(--gray-light); }
+    .area-tag { background: var(--white); border: 1px solid var(--gray-border); border-radius: 40px; padding: 0.4rem 0.8rem; text-align: center; font-weight: 500; font-size: 0.85rem; }
+    /* Testimonial Slider */
+    .testimonial-slider { position: relative; max-width: 800px; margin: 2rem auto; overflow: hidden; }
+    .testimonial-track { display: flex; transition: transform 0.5s ease; }
+    .testimonial-slide { min-width: 100%; padding: 0.5rem; }
+    .testimonial-card { background: var(--gray-light); padding: 1.5rem; border-radius: 1.5rem; text-align: center; }
+    .stars-list { color: #f5b042; margin-bottom: 0.8rem; }
+    .slider-btn { position: absolute; top: 50%; transform: translateY(-50%); background: var(--primary-deep); color: white; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 2; }
+    .slider-prev { left: 10px; }
+    .slider-next { right: 10px; }
+    /* Counters */
+    .counter-grid { display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap; margin: 2rem 0; }
+    .counter-item { text-align: center; }
+    .counter-number { font-size: 2.8rem; font-weight: 800; color: var(--accent); }
+    /* Back to top & mobile bar */
+    .back-to-top { position: fixed; bottom: 80px; right: 20px; background: var(--accent); color: white; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; opacity: 0; visibility: hidden; transition: 0.3s; z-index: 99; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+    .back-to-top.show { opacity: 1; visibility: visible; }
+    .mobile-sticky-bar { position: fixed; bottom: 0; left: 0; width: 100%; background: var(--primary-dark); color: white; padding: 12px; text-align: center; z-index: 100; display: none; }
+    .mobile-sticky-bar a { color: white; background: var(--accent); padding: 8px 20px; border-radius: 40px; text-decoration: none; font-weight: bold; display: inline-block; }
+    /* fade-up animation */
+    .fade-up { opacity: 0; transform: translateY(30px); transition: 0.6s cubic-bezier(0.2, 0.9, 0.4, 1.1); }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    /* Why choose us blocks */
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap: 1.8rem; margin-top: 2rem; }
+    .why-card { background: var(--white); padding: 1.5rem; border-radius: 1.2rem; border-left: 5px solid var(--accent); box-shadow: var(--shadow-sm); }
+    /* Contact form */
+    .contact-wrapper { display: flex; flex-wrap: wrap; gap: 2rem; }
+    .contact-form { flex: 1; background: var(--gray-light); padding: 2rem; border-radius: 1.5rem; }
+    .form-group { margin-bottom: 1.2rem; }
+    .form-group input, .form-group textarea { width: 100%; padding: 1rem; border: 1px solid var(--gray-border); border-radius: 1rem; font-family: inherit; }
+    .btn-submit { background: var(--primary-deep); width: 100%; padding: 1rem; font-weight: bold; color: white; border: none; border-radius: 2rem; cursor: pointer; }
+    .contact-details { flex: 1; }
+    .map-frame { border-radius: 1.5rem; overflow: hidden; margin-top: 1rem; }
+    /* Footer */
+    footer { background: #0A1C2A; color: #ccc; padding: 3rem 0 1.5rem; margin-top: 2rem; }
+    .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+    .footer-col h4 { color: white; margin-bottom: 1rem; }
+    .footer-col a { color: #ccc; text-decoration: none; display: block; margin-bottom: 0.5rem; }
+    .footer-col a:hover { color: var(--accent); }
+    .social-icons a { color: white; margin-right: 1rem; font-size: 1.3rem; }
+    .whatsapp-float { position: fixed; bottom: 20px; left: 20px; background: #25D366; color: white; width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.2); z-index: 98; transition: 0.2s; text-decoration: none; }
+    .whatsapp-float:hover { transform: scale(1.05); background: #128C7E; }
+    @media (max-width: 880px) {
+      .nav-menu { display: none; width: 100%; flex-direction: column; background: white; padding: 1rem 0; }
+      .nav-menu.active { display: flex; }
+      .hamburger { display: block; }
+      .nav-links { flex-direction: column; align-items: center; gap: 1rem; }
+      .hero h1 { font-size: 2.2rem; }
+      .section-title { font-size: 1.8rem; }
+      .mobile-sticky-bar { display: block; }
+      .back-to-top { bottom: 80px; }
+      .whatsapp-float { bottom: 80px; left: 15px; width: 45px; height: 45px; font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <!-- Replace with actual logo image -->
+    <img class="logo-img" src="logo2.png" alt="Plumber On Demand Logo">
+    <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+    <div class="nav-menu" id="navMenu">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#areas">Locations</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="tel:+18884497444" class="header-phone"><i class="fas fa-phone-alt"></i> 1-888-449-7444</a>
+      <a href="#contact" class="emergency-cta"><i class="fas fa-clock"></i> Emergency Booking</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge"><i class="fas fa-truck"></i> Emergency Plumber At Your Door In 45 Minutes</div>
+        <h1>Fast, Reliable <span class="hero-highlight">Plumbing & Drain</span> Services — Any Time, Anywhere</h1>
+        <p>Licensed & insured • 24/7 emergency • Clogged toilets, leaks, camera inspection, sump pumps & more. Serving Toronto, GTA, and 150+ cities.</p>
+        <div class="cta-group">
+          <a href="tel:+18884497444" class="btn-primary"><i class="fas fa-headset"></i> Call Now: 1-888-449-7444</a>
+          <a href="#contact" class="btn-secondary"><i class="fas fa-file-invoice"></i> Request a Quote</a>
+        </div>
+        <div class="trust-row">
+          <span><i class="fas fa-check-circle" style="color:var(--accent);"></i> 45-min response</span>
+          <span><i class="fas fa-shield-alt"></i> Licensed & Insured</span>
+          <span><i class="fas fa-clock"></i> 24/7 Emergency</span>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=800&auto=format" alt="Emergency plumber fixing pipe" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Animated Counters -->
+  <div class="container counter-grid fade-up">
+    <div class="counter-item"><div class="counter-number" data-target="150">0</div><div>Cities Served</div></div>
+    <div class="counter-item"><div class="counter-number" data-target="10000">0</div><div>Happy Customers</div></div>
+    <div class="counter-item"><div class="counter-number" data-target="98">0</div><div>Satisfaction Rate %</div></div>
+  </div>
+
+  <!-- Services Grid (Plumbing & Drain Services) -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title fade-up">Plumbing & Drain Services</h2>
+      <div class="section-sub fade-up">We handle everything from minor leaks to major sewer line repairs</div>
+      <div class="services-grid">
+        <div class="service-card fade-up"><i class="fas fa-toilet"></i><h3>Clogged Toilets & Sinks</h3><p>Fast, effective clearing of blockages.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-faucet"></i><h3>Faucet Installation</h3><p>New faucets, repairs, leak fixes.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-water-leak"></i><h3>Leaking Pipes</h3><p>Detect and repair leaks quickly.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-kitchen-set"></i><h3>Kitchen Drain Cleaning</h3><p>Hydro jetting, snaking, full cleaning.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-tools"></i><h3>Appliance Installation</h3><p>Dishwashers, washing machines, water heaters.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-video"></i><h3>Drain Camera Inspection</h3><p>Pinpoint blockages and pipe damage.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-toilet"></i><h3>Toilet Replacement</h3><p>Installation and eco-friendly options.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-sewer"></i><h3>Sewage Drain Repair</h3><p>Trenchless and traditional repair.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-snowplow"></i><h3>Drain Snaking</h3><p>Quick removal of stubborn clogs.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-water"></i><h3>Water Main Service</h3><p>Repair and replacement of main lines.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-pump-water"></i><h3>Sump Pump</h3><p>Installation, repair, battery backup.</p></div>
+        <div class="service-card fade-up"><i class="fas fa-shower"></i><h3>Shower Repair</h3><p>Faucets, valves, pressure issues.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Slider (advanced JS) -->
+  <section style="background: #F8FAFE;">
+    <div class="container">
+      <h2 class="section-title fade-up">What Our Customers Say</h2>
+      <div class="testimonial-slider">
+        <button class="slider-btn slider-prev"><i class="fas fa-chevron-left"></i></button>
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-slide"><div class="testimonial-card"><div class="stars-list">★★★★★</div><p>"Arrived in 30 minutes, fixed my burst pipe fast. Fair price and very professional."</p><strong>- David, Mississauga</strong></div></div>
+          <div class="testimonial-slide"><div class="testimonial-card"><div class="stars-list">★★★★★</div><p>"Great service – used camera inspection to find a root intrusion. Saved me thousands."</p><strong>- Lisa, Oakville</strong></div></div>
+          <div class="testimonial-slide"><div class="testimonial-card"><div class="stars-list">★★★★★</div><p>"Reliable, honest, and quick. I recommend them to all my neighbours."</p><strong>- Mike, Toronto</strong></div></div>
+        </div>
+        <button class="slider-btn slider-next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section>
+    <div class="container">
+      <h2 class="section-title fade-up">Why Plumber On Demand?</h2>
+      <div class="why-grid">
+        <div class="why-card"><i class="fas fa-tachometer-alt fa-2x" style="color:var(--accent);"></i><h3>45-Min Response</h3><p>Emergency arrival guaranteed.</p></div>
+        <div class="why-card"><i class="fas fa-dollar-sign fa-2x" style="color:var(--accent);"></i><h3>Transparent Pricing</h3><p>Upfront, flat-rate, no hidden fees.</p></div>
+        <div class="why-card"><i class="fas fa-user-check fa-2x" style="color:var(--accent);"></i><h3>Licensed & Insured</h3><p>Certified technicians, background checks.</p></div>
+        <div class="why-card"><i class="fas fa-calendar-week fa-2x" style="color:var(--accent);"></i><h3>24/7 Availability</h3><p>Day or night, we answer.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Areas (Long list) -->
+  <section id="areas" style="background:#F4F6F9;">
+    <div class="container">
+      <h2 class="section-title fade-up">Service Areas – 150+ Locations</h2>
+      <div class="areas-grid" id="serviceAreasList">
+        <!-- Dynamically filled with JS to keep HTML clean, but we'll hardcode the main list from content -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section with two offices -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title fade-up">Contact Us – Free Estimate</h2>
+      <div class="contact-wrapper">
+        <div class="contact-form">
+          <h3>Send a Message</h3>
+          <form id="contactForm">
+            <div class="form-group"><input type="text" id="fullName" placeholder="Name *" required></div>
+            <div class="form-group"><input type="email" id="email" placeholder="Email"></div>
+            <div class="form-group"><textarea id="message" rows="4" placeholder="Type your message..."></textarea></div>
+            <div id="formError" style="color: red; margin-bottom: 1rem;"></div>
+            <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send message</button>
+          </form>
+        </div>
+        <div class="contact-details">
+          <p><i class="fas fa-phone-alt"></i> <strong>Call us 24/7:</strong> <a href="tel:+18884497444" style="color:var(--accent); font-weight:800;">1-888-449-7444</a></p>
+          <p><i class="fas fa-envelope"></i> info@plumberondemand.ca</p>
+          <p><i class="fas fa-map-marker-alt"></i> <strong>Toronto Office:</strong> 2000 Eglinton Ave West, Toronto, ON M6E 2J9</p>
+          <p><i class="fas fa-map-marker-alt"></i> <strong>Mississauga Office:</strong> 1310 Dundas St. East, #223, Mississauga, ON L4Y 2C1</p>
+          <div class="map-frame">
+            <iframe width="100%" height="240" style="border:0" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=2000%20Eglinton%20Ave%20West%20Toronto&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Plumber On Demand</h4><p>Emergency plumbing, drain services, camera inspection, sump pumps. Serving Toronto & GTA since 2014.</p><div class="social-icons"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-google"></i></a></div></div>
+      <div class="footer-col"><h4>Quick Links</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#areas">Locations</a><a href="#contact">Contact</a><a href="#">Franchise Opportunities</a><a href="#">Careers</a></div>
+      <div class="footer-col"><h4>Contact Info</h4><p><i class="fas fa-phone"></i> 1-888-449-7444</p><p><i class="fas fa-envelope"></i> info@plumberondemand.ca</p><p><i class="fab fa-whatsapp"></i> WhatsApp chat available</p></div>
+    </div>
+    <div class="copyright" style="text-align:center; border-top:1px solid #2c3e44; padding-top:1.5rem;">© <span id="currentYear"></span> Plumber On Demand, All Rights Reserved. | <a href="#" style="color:#ccc;">Franchise Opportunities</a> | <a href="#" style="color:#ccc;">Careers</a></div>
+  </div>
+</footer>
+
+<!-- Back to Top & WhatsApp Float -->
+<div class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></div>
+<div class="mobile-sticky-bar"><a href="tel:+18884497444"><i class="fas fa-phone"></i> Emergency Call: 1-888-449-7444</a></div>
+<a href="https://wa.me/18884497444" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+  (function() {
+    // 1. Mobile menu toggle
+    const hamburger = document.getElementById('hamburgerBtn');
+    const navMenu = document.getElementById('navMenu');
+    if (hamburger) hamburger.addEventListener('click', () => navMenu.classList.toggle('active'));
+    document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => navMenu.classList.remove('active')));
+
+    // 2. Back to top
+    const backBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => { if (window.scrollY > 300) backBtn.classList.add('show'); else backBtn.classList.remove('show'); });
+    backBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // 3. Animated counters
+    const counters = document.querySelectorAll('.counter-number');
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const target = parseInt(el.getAttribute('data-target'));
+          let current = 0;
+          const increment = target / 50;
+          const update = () => {
+            current += increment;
+            if (current < target) { el.innerText = Math.floor(current); requestAnimationFrame(update); }
+            else el.innerText = target;
+          };
+          update();
+          counterObserver.unobserve(el);
+        }
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(c => counterObserver.observe(c));
+
+    // 4. Testimonial slider
+    const track = document.getElementById('testimonialTrack');
+    const slides = document.querySelectorAll('.testimonial-slide');
+    const prev = document.querySelector('.slider-prev'), next = document.querySelector('.slider-next');
+    let idx = 0;
+    if (slides.length) {
+      const update = () => track.style.transform = `translateX(-${idx * 100}%)`;
+      if (prev) prev.onclick = () => { idx = (idx - 1 + slides.length) % slides.length; update(); };
+      if (next) next.onclick = () => { idx = (idx + 1) % slides.length; update(); };
+      setInterval(() => { idx = (idx + 1) % slides.length; update(); }, 5000);
+    }
+
+    // 5. Fade-up animations
+    const fadeEls = document.querySelectorAll('.fade-up');
+    const fadeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.2 });
+    fadeEls.forEach(el => fadeObserver.observe(el));
+
+    // 6. Contact form validation
+    const form = document.getElementById('contactForm');
+    const errorDiv = document.getElementById('formError');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('fullName').value.trim();
+        const msg = document.getElementById('message').value.trim();
+        if (!name || !msg) { errorDiv.innerText = '❌ Please enter your name and message.'; return; }
+        errorDiv.innerText = '';
+        alert('✅ Thank you! A Plumber On Demand representative will contact you shortly.');
+        form.reset();
+      });
+    }
+
+    // 7. Dynamic year
+    document.getElementById('currentYear').innerText = new Date().getFullYear();
+
+    // 8. Smooth scroll with offset
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === "#" || targetId === "") return;
+        const target = document.querySelector(targetId);
+        if (target) {
+          e.preventDefault();
+          const offset = 80;
+          const pos = target.getBoundingClientRect().top + window.scrollY;
+          window.scrollTo({ top: pos - offset, behavior: 'smooth' });
+          if (navMenu.classList.contains('active')) navMenu.classList.remove('active');
+        }
+      });
+    });
+
+    // 9. Populate service areas (huge list from content)
+    const areaList = [
+      "Acton", "Ajax", "Ancaster", "Aurora", "Barrie", "Bolton", "Brantford", "Brampton", "Burlington", "Caledon", "Cambridge", "Collingwood", "Etobicoke", "Fergus", "Georgetown", "Beeton", "Scugog", "Bowmanville", "Bradford", "Bond Head", "Brooklin", "Carlisle", "Cayuga", "Claremont", "Tottenham", "Altona", "Alton", "Alliston", "Angus", "Arthur", "Ashburn", "Asnorveldt", "Ayr", "Baldwin", "Beamsville", "Grimsby", "Guelph", "Halton Hills", "Hamilton", "Innisfil", "Keswick", "King City", "Kitchener", "Maple", "Markham", "Milton", "Mississauga", "Mount Albert", "Muskoka", "Clarington", "Cookstown", "Dundas", "East Gwillimbury", "Elmira", "Erin", "Flamborough", "Fort Erie", "Kleinburg", "Waterdown", "Waterford", "Brookville", "Caledonia", "Clyde", "Columbus", "Copetown", "Gilford", "Goodwood", "Hillsburg", "Holland Landing", "Jerseyville", "Newmarket", "Niagara Region", "Nobleton", "North York", "Oakville", "Ohsweken", "Orangeville", "Orillia", "Oshawa", "Pickering", "Port Colborne", "Port Dover", "Port Maitland", "Richmond Hill", "Scarborough", "St. Catharines", "Stoney Creek", "Stouffville", "Stratford", "Thornhill", "Thorold", "New Tecumseth", "Newcastle", "Puslinch", "Schomberg", "Thornton", "Lincoln", "Mount Hope", "Myrtle", "New Hamburg", "Newtonville", "Pelham", "Port Perry", "Queensville", "Binbrook", "Toronto", "Toronto Downtown", "Toronto East", "Toronto East York", "Toronto Midtown", "Toronto Uptown", "Toronto West", "Toronto York", "Uxbridge", "Vaughan", "Whitby", "Waterloo", "Welland", "Wellandport", "Woodbridge", "Woodstock", "Paris", "Georgina", "Kawartha Lakes", "Mono", "Niagara-on-the-lake", "Porthope", "Rocton", "Sandford", "Sheffield", "Simcoe", "Smithville", "St. George", "St. Jacobs", "Sutton", "Utopia", "Westover", "Zephyr", "Raglan", "Blue Mountain"
+    ];
+    const container = document.getElementById('serviceAreasList');
+    if (container) {
+      areaList.forEach(area => {
+        const span = document.createElement('div');
+        span.className = 'area-tag';
+        span.innerText = area;
+        container.appendChild(span);
+      });
+    }
+  })();
+</script>
+</body>
+</html>
